@@ -1,2 +1,9 @@
+# Dependencies
 node_modules/
+
+# Environment variables and secrets
 .env
+
+# Live refresh tokens
+sita.txt
+admin.txt
